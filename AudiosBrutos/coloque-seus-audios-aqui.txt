@@ -1,0 +1,1 @@
+Por favor, coloque seus arquivos de áudio (.mp3, .wav, .m4a, .flac) nesta pasta para que o script possa processá-los.

@@ -1,0 +1,26 @@
+# Ambientes virtuais do Python
+venv/
+.venv/
+env/
+.env
+
+# Arquivos de cache e compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pastas de saída geradas pelo script
+/demucs_output/
+/Transcricoes/
+/checkpoints/
+
+# Arquivos de configuração de IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
